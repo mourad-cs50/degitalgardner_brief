@@ -107,10 +107,18 @@
                  
                 />
               </div>
+
               <input
                 type="submit" id="subbtn" name = "submit" value = "register"
                 class="w-full cursor-pointer text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center">
             </form>
+
+            <?php
+             if(isset($_SESSION['register_error'])){
+                echo '<p class="text-red-500 mb-4">'.$_SESSION['register_error'].'</p>';
+                unset($_SESSION['register_error']);
+                  }
+                     ?>
 
           </div>
         </div>
@@ -123,6 +131,6 @@
         </div>
       </div>
     </div>
-    <script src="register.js"></script>
+    <!-- <script src="register.js"></script> -->
   </body>
 </html>
